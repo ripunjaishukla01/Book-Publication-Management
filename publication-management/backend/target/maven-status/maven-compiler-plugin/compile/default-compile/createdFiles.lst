@@ -1,0 +1,16 @@
+com\publication\app\entity\Admin.class
+com\publication\app\entity\User.class
+com\publication\app\entity\Book.class
+com\publication\app\repository\UserRepository.class
+com\publication\app\repository\BookRepository.class
+com\publication\app\controller\AdminController.class
+com\publication\app\repository\AdminRepository.class
+com\publication\app\controller\BookController.class
+com\publication\app\dto\AuthResponse.class
+com\publication\app\dto\LoginRequest.class
+com\publication\app\controller\AuthController.class
+com\publication\app\dto\RegisterRequest.class
+com\publication\app\security\JwtUtil.class
+com\publication\app\service\BookService.class
+com\publication\app\config\SecurityConfig.class
+com\publication\app\PublicationManagementApplication.class

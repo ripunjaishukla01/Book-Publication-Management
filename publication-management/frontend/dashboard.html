@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Insane  Publication </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="topbar">
+        <h2>Insane  Publication </h2>
+        <div class="topbar-right">
+            <span id="welcomeUser">Welcome</span>
+            <button type="button" onclick="logout()">Logout</button>
+        </div>
+    </div>
+
+    <div class="dashboard-grid">
+        <div class="sidebar">
+            <button type="button" onclick="showSection('addBookSection')">Add Book</button>
+            <button type="button" onclick="showSection('bookListSection'); loadBooks();">Book List</button>
+        </div>
+
+        <div class="main-content">
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>Total Books</h3>
+                    <p id="totalBooks">0</p>
+                </div>
+            </div>
+
+            <div id="addBookSection" class="section-card">
+                <h3>Add Book</h3>
+
+                <input type="text" id="bookName" placeholder="Book Name">
+                <input type="text" id="className" placeholder="Class Name">
+                <input type="text" id="subjectName" placeholder="Subject Name">
+                <input type="text" id="authorName" placeholder="Author Name">
+                <input type="text" id="publicationName" placeholder="Publication Name">
+                <input type="number" id="price" placeholder="Price">
+                <input type="text" id="edition" placeholder="Edition">
+                <input type="text" id="language" placeholder="Language">
+                <input type="text" id="isbnCode" placeholder="ISBN Code">
+                <input type="number" id="stock" placeholder="Stock">
+                <textarea id="description" placeholder="Description"></textarea>
+
+                <button type="button" onclick="addBook()">Add Book</button>
+                <p id="bookMsg"></p>
+            </div>
+
+            <div id="bookListSection" class="section-card" style="display:none;">
+                <h3>Books List</h3>
+
+                <input type="text" id="searchText" placeholder="Search by book name">
+                <button type="button" onclick="searchByName()">Search</button>
+                <button type="button" onclick="loadBooks()">Refresh</button>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Book Name</th>
+                            <th>Class</th>
+                            <th>Subject</th>
+                            <th>Author</th>
+                            <th>Publication</th>
+                            <th>Price</th>
+                            <th>Stock</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="bookTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+D:\publication-management\backend\src\main\java\com\publication\app\config\SecurityConfig.java
+D:\publication-management\backend\src\main\java\com\publication\app\controller\AdminController.java
+D:\publication-management\backend\src\main\java\com\publication\app\controller\AuthController.java
+D:\publication-management\backend\src\main\java\com\publication\app\controller\BookController.java
+D:\publication-management\backend\src\main\java\com\publication\app\dto\AuthResponse.java
+D:\publication-management\backend\src\main\java\com\publication\app\dto\LoginRequest.java
+D:\publication-management\backend\src\main\java\com\publication\app\dto\RegisterRequest.java
+D:\publication-management\backend\src\main\java\com\publication\app\entity\Admin.java
+D:\publication-management\backend\src\main\java\com\publication\app\entity\Book.java
+D:\publication-management\backend\src\main\java\com\publication\app\entity\User.java
+D:\publication-management\backend\src\main\java\com\publication\app\PublicationManagementApplication.java
+D:\publication-management\backend\src\main\java\com\publication\app\repository\AdminRepository.java
+D:\publication-management\backend\src\main\java\com\publication\app\repository\BookRepository.java
+D:\publication-management\backend\src\main\java\com\publication\app\repository\UserRepository.java
+D:\publication-management\backend\src\main\java\com\publication\app\security\JwtUtil.java
+D:\publication-management\backend\src\main\java\com\publication\app\service\BookService.java

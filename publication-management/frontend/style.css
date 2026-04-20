@@ -1,0 +1,446 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: lightcyan;
+    color: #222;
+}
+
+/* =========================
+   LOGIN / REGISTER PAGE
+========================= */
+.auth-body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    padding: 20px;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 420px;
+}
+
+.auth-card {
+    background: #ffffff;
+    padding: 30px 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.auth-card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1e3c72;
+}
+
+.auth-card p {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.auth-card a {
+    color: #1e3c72;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.auth-card a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   COMMON FORM ELEMENTS
+========================= */
+input,
+select,
+textarea,
+button {
+    width: 100%;
+    padding: 12px 14px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: 1px solid #cfd8e3;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #1e3c72;
+    box-shadow: 0 0 0 3px rgba(30, 60, 114, 0.12);
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+button {
+    background: #1e3c72;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #16305d;
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* =========================
+   TOPBAR
+========================= */
+.topbar {
+    width: 100%;
+    background: lightcoral;
+    color: white;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+.topbar h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.topbar div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.topbar span {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.topbar button,
+.topbar a button {
+    width: auto;
+    min-width: 100px;
+    padding: 10px 16px;
+    margin: 0;
+    background: #ffffff;
+    color: #2c66d3;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.topbar button:hover,
+.topbar a button:hover {
+    background: #e8eef9;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.section-card,
+.card,
+.stat-card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 22px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    margin-bottom: 22px;
+}
+
+.section-card h3,
+.card h3,
+.card h2 {
+    margin-bottom: 15px;
+    color: #1e3c72;
+}
+
+/* =========================
+   DASHBOARD LAYOUT
+========================= */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    min-height: calc(100vh - 72px);
+}
+
+.sidebar {
+    background:lightcyan;
+    padding: 20px;
+    border-right: 1px solid #e2e8f0;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.04);
+}
+
+.sidebar button {
+    margin-bottom: 12px;
+    background: #f1f5fb;
+    color: #1e3c72;
+    border: 1px solid #dbe4f0;
+    font-weight: 700;
+}
+
+.sidebar button:hover {
+    background: #1e3c72;
+    color: white;
+}
+
+.main-content {
+    padding: 24px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.stat-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #1e3c72;
+}
+
+.stat-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #222;
+}
+
+/* =========================
+   TABLE
+========================= */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+table th {
+    background: #1e3c72;
+    color: white;
+    padding: 12px;
+    font-size: 14px;
+    text-align: center;
+}
+
+table td {
+    border: 1px solid #e5e7eb;
+    padding: 12px;
+    text-align: center;
+    font-size: 14px;
+}
+
+table tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+table tr:hover {
+    background: #eef4ff;
+}
+
+table button {
+    width: auto;
+    min-width: 70px;
+    padding: 8px 12px;
+    margin: 2px;
+    font-size: 13px;
+    border-radius: 7px;
+}
+
+table button:first-child {
+    background: #0f766e;
+    color: white;
+}
+
+table button:first-child:hover {
+    background: #0b5e58;
+}
+
+table button:last-child {
+    background: #b91c1c;
+    color: white;
+}
+
+table button:last-child:hover {
+    background: #991b1b;
+}
+
+/* =========================
+   MESSAGE TEXT
+========================= */
+#loginMsg,
+#registerMsg,
+#bookMsg,
+#msg {
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #b91c1c;
+    text-align: center;
+}
+
+/* =========================
+   LINKS / BUTTON ROW
+========================= */
+.action-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.action-row button {
+    width: auto;
+}
+
+/* =========================
+   SEARCH BOX AREA
+========================= */
+.search-box {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.search-box button {
+    width: auto;
+    min-width: 120px;
+}
+
+/* =========================
+   FOR ADD / EDIT PAGE
+========================= */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.form-grid textarea {
+    grid-column: 1 / -1;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+/* =========================
+   SMALL BUTTONS
+========================= */
+.small-btn {
+    width: auto;
+    padding: 9px 14px;
+    font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 992px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        border-right: none;
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .topbar div {
+        width: 100%;
+    }
+
+    .topbar button,
+    .topbar a button {
+        width: auto;
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    .section-card,
+    .card,
+    .stat-card {
+        padding: 16px;
+    }
+
+    table th,
+    table td {
+        padding: 10px 8px;
+        font-size: 13px;
+    }
+
+    .search-box {
+        grid-template-columns: 1fr;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 22px 16px;
+    }
+
+    .topbar h2 {
+        font-size: 20px;
+    }
+
+    input,
+    select,
+    textarea,
+    button {
+        font-size: 14px;
+        padding: 11px 12px;
+    }
+
+    .stat-card p {
+        font-size: 22px;
+    }
+}

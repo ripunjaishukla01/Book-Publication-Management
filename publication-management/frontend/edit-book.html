@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="topbar">
+        <h2>Edit Book</h2>
+        <div>
+            <a href="dashboard.html"><button type="button">Dashboard</button></a>
+            <button type="button" onclick="logout()">Logout</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="section-card">
+            <h3>Update Book Details</h3>
+
+            <input type="hidden" id="bookId">
+
+            <input type="text" id="bookName" placeholder="Book Name">
+            <input type="text" id="className" placeholder="Class Name">
+            <input type="text" id="subjectName" placeholder="Subject Name">
+            <input type="text" id="authorName" placeholder="Author Name">
+            <input type="text" id="publicationName" placeholder="Publication Name">
+            <input type="number" id="price" placeholder="Price">
+            <input type="text" id="edition" placeholder="Edition">
+            <input type="text" id="language" placeholder="Language">
+            <input type="text" id="isbnCode" placeholder="ISBN Code">
+            <input type="number" id="stock" placeholder="Stock Quantity">
+            <textarea id="description" placeholder="Description"></textarea>
+
+            <button type="button" onclick="updateBookByPage()">Update Book</button>
+            <p id="bookMsg"></p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        window.onload = function () {
+            loadBookForEdit();
+        };
+    </script>
+</body>
+</html>
